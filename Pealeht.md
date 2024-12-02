@@ -1,6 +1,6 @@
 # Pealeht
 
-Miisude Maffia pealeht on sissejuhatus meie veebilehele ja gruppi liikmetele. Lehel saab navigeerida läbi piltide alamlehtedele iga kassi kohta.
+Miisude Maffia pealeht on sissejuhatus meie veebilehele ja grupiliikmetele. Lehel saab navigeerida läbi piltide alamlehtedele iga kassi kohta.
 
 ## Pealehe Struktuur
 Ülemine osa - Lehe pealkiri
@@ -14,6 +14,6 @@ HTML fail: 'index.html'
 
 ## Kassi lehed
 - Patricku kass
-- Anne-Liine kass
+- Anne-Liine kassid
 - Mirelle kass
 
